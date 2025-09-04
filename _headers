@@ -1,0 +1,4 @@
+/static/myGaruStandalone.js
+  Timing-Allow-Origin: *
+  Cache-Control: public, max-age=31536000
+
